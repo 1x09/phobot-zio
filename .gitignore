@@ -1,0 +1,31 @@
+# Gradle / Loom build output and caches
+.gradle/
+.gradle-user-home/
+build/
+out/
+bin/
+*.class
+
+# Minecraft dev runtime
+run/
+logs/
+crash-reports/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Upstream reference material and scratch extraction (not part of the port)
+work/
+phobot-1.20.4/
+
+# Git bundles
+*.bundle
+
+# OS noise
+.DS_Store
+Thumbs.db
